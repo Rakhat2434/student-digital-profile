@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-plex), ui-sans-serif, system-ui, sans-serif;
+  --color-ink: #0f1f2e;
+  --color-muted: #5b6b7a;
+  --color-line: #e3e8ee;
+  --color-canvas: #f5f7f9;
+  --color-accent: #0f5f73;
+  --color-accent-soft: #e6f1f4;
+  --color-good: #1f7a4d;
+  --color-warn: #a15c00;
+  --color-bad: #b3261e;
+}
+
+html { color: var(--color-ink); background: var(--color-canvas); }
+body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+
+@layer components {
+  .card { @apply rounded-xl border border-line bg-white; }
+  .btn-primary { @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-medium transition disabled:opacity-50 bg-accent text-white hover:bg-[#0b4a5a]; }
+  .btn-ghost { @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-medium transition disabled:opacity-50 border border-line bg-white hover:bg-canvas; }
+  .label { @apply text-xs font-semibold uppercase tracking-wide text-muted; }
+  .table-wrap { @apply overflow-x-auto; }
+  table.data { @apply w-full text-sm; }
+  table.data th { @apply border-b border-line px-3 py-2 text-left text-xs font-semibold uppercase tracking-wide text-muted; }
+  table.data td { @apply border-b border-line px-3 py-2; }
+  table.data tr:last-child td { @apply border-b-0; }
+  .badge { @apply inline-flex items-center rounded-full px-2 py-0.5 text-xs font-medium; }
+}
