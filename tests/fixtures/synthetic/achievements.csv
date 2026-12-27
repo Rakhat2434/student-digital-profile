@@ -1,0 +1,182 @@
+achievement_id,student_id,component,type,title,level,date,semester,status
+A00001,S0002,professional,skill,Подтверждённый навык: SQL,city,2025-11-17,5,pending
+A00002,S0002,professional,internship,Летняя стажировка в ИТ-компании,national,2025-09-28,5,confirmed
+A00003,S0002,social,volunteering,Волонтёрство на городском мероприятии,city,2023-11-22,1,confirmed
+A00004,S0003,professional,skill,Подтверждённый навык: SQL,city,2024-03-03,2,confirmed
+A00005,S0003,social,competition,Призёр олимпиады по программированию,university,2023-09-24,1,confirmed
+A00006,S0003,social,competition,Участие в хакатоне,national,2023-09-15,1,confirmed
+A00007,S0003,social,community,Работа в студенческом совете,university,2025-10-19,5,confirmed
+A00008,S0004,professional,internship,Летняя стажировка в ИТ-компании,international,2026-04-13,6,confirmed
+A00009,S0004,social,competition,Призёр олимпиады по программированию,city,2024-03-08,2,confirmed
+A00010,S0004,social,competition,Призёр олимпиады по программированию,city,2024-04-22,2,confirmed
+A00011,S0005,social,volunteering,Волонтёрство на городском мероприятии,national,2024-05-02,2,pending
+A00012,S0005,social,competition,Участие в хакатоне,university,2026-03-24,6,confirmed
+A00013,S0005,social,volunteering,Волонтёрство на городском мероприятии,national,2024-02-29,2,confirmed
+A00014,S0006,professional,certificate,Сертификат Coursera: Machine Learning,university,2025-02-22,4,confirmed
+A00015,S0006,social,volunteering,Волонтёрство на городском мероприятии,national,2024-12-15,3,confirmed
+A00016,S0007,research,project,Участие в научном проекте кафедры,city,2025-05-13,4,confirmed
+A00017,S0007,professional,internship,Летняя стажировка в ИТ-компании,international,2024-09-18,3,pending
+A00018,S0007,social,competition,Участие в хакатоне,international,2024-01-29,2,confirmed
+A00019,S0008,professional,certificate,Сертификат Coursera: Machine Learning,university,2023-10-19,1,confirmed
+A00020,S0008,social,community,Работа в студенческом совете,university,2024-03-30,2,pending
+A00021,S0009,research,project,Участие в научном проекте кафедры,university,2025-03-16,4,pending
+A00022,S0009,social,competition,Участие в хакатоне,university,2023-10-18,1,confirmed
+A00023,S0009,social,competition,Участие в хакатоне,national,2025-04-14,4,confirmed
+A00024,S0010,research,publication,Статья в сборнике студенческой конференции,university,2023-10-26,1,confirmed
+A00025,S0010,research,conference,Доклад на научной конференции,university,2024-03-06,2,confirmed
+A00026,S0010,professional,skill,Подтверждённый навык: SQL,city,2025-02-01,4,confirmed
+A00027,S0010,professional,certificate,Сертификат Cisco CCNA,national,2026-01-30,6,confirmed
+A00028,S0010,social,volunteering,Волонтёрство на городском мероприятии,international,2024-11-05,3,confirmed
+A00029,S0010,social,competition,Призёр олимпиады по программированию,international,2023-09-29,1,confirmed
+A00030,S0011,professional,certificate,Сертификат AWS Cloud Practitioner,international,2024-11-04,3,confirmed
+A00031,S0011,social,competition,Участие в хакатоне,university,2026-01-30,6,confirmed
+A00032,S0012,professional,skill,Подтверждённый навык: SQL,university,2024-05-06,2,confirmed
+A00033,S0013,professional,internship,Летняя стажировка в ИТ-компании,city,2025-11-05,5,confirmed
+A00034,S0014,research,publication,Статья в сборнике студенческой конференции,city,2025-09-21,5,pending
+A00035,S0014,social,competition,Участие в хакатоне,city,2024-02-05,2,confirmed
+A00036,S0015,research,publication,Статья в сборнике студенческой конференции,city,2026-05-06,6,confirmed
+A00037,S0015,research,conference,Доклад на научной конференции,university,2026-01-31,6,confirmed
+A00038,S0015,professional,internship,Летняя стажировка в ИТ-компании,national,2025-12-24,5,confirmed
+A00039,S0015,professional,internship,Летняя стажировка в ИТ-компании,international,2023-09-20,1,confirmed
+A00040,S0015,social,volunteering,Волонтёрство на городском мероприятии,university,2023-12-15,1,confirmed
+A00041,S0015,social,competition,Призёр олимпиады по программированию,national,2025-03-10,4,confirmed
+A00042,S0015,social,community,Работа в студенческом совете,city,2023-10-11,1,confirmed
+A00043,S0016,research,project,Участие в научном проекте кафедры,international,2025-09-10,5,confirmed
+A00044,S0016,professional,certificate,Сертификат AWS Cloud Practitioner,international,2026-02-23,6,pending
+A00045,S0016,professional,certificate,Сертификат AWS Cloud Practitioner,national,2024-10-15,3,confirmed
+A00046,S0017,professional,certificate,Сертификат AWS Cloud Practitioner,city,2024-02-27,2,pending
+A00047,S0018,research,conference,Доклад на научной конференции,international,2026-04-07,6,confirmed
+A00048,S0018,professional,internship,Летняя стажировка в ИТ-компании,international,2026-04-27,6,confirmed
+A00049,S0018,social,competition,Призёр олимпиады по программированию,city,2023-09-14,1,confirmed
+A00050,S0018,social,community,Работа в студенческом совете,university,2024-02-11,2,confirmed
+A00051,S0019,research,publication,Статья в сборнике студенческой конференции,international,2023-09-12,1,pending
+A00052,S0019,social,community,Работа в студенческом совете,international,2025-11-26,5,pending
+A00053,S0021,professional,internship,Летняя стажировка в ИТ-компании,national,2025-10-20,5,confirmed
+A00054,S0021,social,volunteering,Волонтёрство на городском мероприятии,university,2024-10-25,3,confirmed
+A00055,S0021,social,competition,Участие в хакатоне,city,2024-04-15,2,confirmed
+A00056,S0021,social,community,Работа в студенческом совете,university,2025-12-25,5,confirmed
+A00057,S0023,research,project,Участие в научном проекте кафедры,city,2023-10-08,1,confirmed
+A00058,S0023,research,conference,Доклад на научной конференции,national,2026-03-15,6,pending
+A00059,S0023,professional,certificate,Сертификат Coursera: Machine Learning,national,2025-02-16,4,confirmed
+A00060,S0023,social,community,Работа в студенческом совете,university,2025-09-06,5,confirmed
+A00061,S0025,professional,skill,Подтверждённый навык: SQL,national,2024-12-02,3,confirmed
+A00062,S0025,professional,certificate,Сертификат AWS Cloud Practitioner,national,2024-11-26,3,confirmed
+A00063,S0025,social,competition,Призёр олимпиады по программированию,city,2024-03-26,2,confirmed
+A00064,S0026,research,publication,Статья в сборнике студенческой конференции,international,2025-11-29,5,confirmed
+A00065,S0026,research,publication,Статья в сборнике студенческой конференции,university,2026-04-13,6,confirmed
+A00066,S0026,social,community,Работа в студенческом совете,university,2025-04-04,4,confirmed
+A00067,S0026,social,competition,Участие в хакатоне,city,2024-12-02,3,confirmed
+A00068,S0026,social,community,Работа в студенческом совете,national,2026-03-25,6,confirmed
+A00069,S0027,research,project,Участие в научном проекте кафедры,national,2024-02-01,2,confirmed
+A00070,S0027,professional,certificate,Сертификат Coursera: Machine Learning,city,2026-04-17,6,pending
+A00071,S0027,professional,certificate,Сертификат AWS Cloud Practitioner,national,2024-02-17,2,confirmed
+A00072,S0027,professional,certificate,Сертификат Coursera: Machine Learning,national,2025-03-08,4,confirmed
+A00073,S0027,social,community,Работа в студенческом совете,university,2023-11-05,1,pending
+A00074,S0028,research,project,Участие в научном проекте кафедры,international,2023-11-12,1,confirmed
+A00075,S0028,research,publication,Статья в сборнике студенческой конференции,city,2024-02-14,2,confirmed
+A00076,S0028,professional,internship,Летняя стажировка в ИТ-компании,national,2024-05-09,2,confirmed
+A00077,S0028,professional,certificate,Сертификат AWS Cloud Practitioner,national,2025-04-10,4,pending
+A00078,S0028,professional,certificate,Сертификат Coursera: Machine Learning,university,2026-01-20,6,confirmed
+A00079,S0028,social,competition,Участие в хакатоне,city,2024-03-22,2,confirmed
+A00080,S0029,research,conference,Доклад на научной конференции,international,2026-03-12,6,confirmed
+A00081,S0029,professional,internship,Летняя стажировка в ИТ-компании,university,2025-01-24,4,confirmed
+A00082,S0029,social,competition,Призёр олимпиады по программированию,city,2025-09-08,5,confirmed
+A00083,S0031,professional,certificate,Сертификат Cisco CCNA,international,2024-11-09,1,confirmed
+A00084,S0031,social,competition,Призёр олимпиады по программированию,international,2025-12-08,3,confirmed
+A00085,S0031,social,competition,Призёр олимпиады по программированию,city,2026-03-04,4,pending
+A00086,S0031,social,community,Работа в студенческом совете,city,2025-09-27,3,pending
+A00087,S0032,research,conference,Доклад на научной конференции,city,2024-10-04,1,confirmed
+A00088,S0032,research,publication,Статья в сборнике студенческой конференции,university,2025-04-05,2,confirmed
+A00089,S0032,professional,certificate,Сертификат AWS Cloud Practitioner,national,2026-04-28,4,confirmed
+A00090,S0032,professional,certificate,Сертификат AWS Cloud Practitioner,university,2024-11-28,1,pending
+A00091,S0032,social,volunteering,Волонтёрство на городском мероприятии,international,2024-11-01,1,confirmed
+A00092,S0032,social,competition,Призёр олимпиады по программированию,city,2026-02-15,4,confirmed
+A00093,S0032,social,volunteering,Волонтёрство на городском мероприятии,international,2025-11-29,3,confirmed
+A00094,S0033,professional,certificate,Сертификат Cisco CCNA,university,2026-03-26,4,confirmed
+A00095,S0033,social,volunteering,Волонтёрство на городском мероприятии,city,2026-04-07,4,confirmed
+A00096,S0034,research,conference,Доклад на научной конференции,national,2025-04-20,2,confirmed
+A00097,S0034,professional,certificate,Сертификат Cisco CCNA,national,2026-02-19,4,confirmed
+A00098,S0034,social,volunteering,Волонтёрство на городском мероприятии,international,2024-09-25,1,pending
+A00099,S0034,social,volunteering,Волонтёрство на городском мероприятии,national,2024-11-27,1,confirmed
+A00100,S0035,research,conference,Доклад на научной конференции,university,2024-12-19,1,confirmed
+A00101,S0035,professional,certificate,Сертификат AWS Cloud Practitioner,national,2025-12-17,3,confirmed
+A00102,S0035,social,volunteering,Волонтёрство на городском мероприятии,city,2024-11-29,1,confirmed
+A00103,S0036,social,competition,Призёр олимпиады по программированию,national,2024-12-19,1,confirmed
+A00104,S0036,social,volunteering,Волонтёрство на городском мероприятии,international,2026-03-19,4,confirmed
+A00105,S0036,social,community,Работа в студенческом совете,international,2026-04-13,4,pending
+A00106,S0037,research,project,Участие в научном проекте кафедры,city,2024-09-19,1,confirmed
+A00107,S0037,professional,skill,Подтверждённый навык: SQL,international,2026-02-12,4,confirmed
+A00108,S0037,professional,certificate,Сертификат Coursera: Machine Learning,city,2024-11-06,1,pending
+A00109,S0037,social,volunteering,Волонтёрство на городском мероприятии,national,2024-11-28,1,confirmed
+A00110,S0037,social,competition,Участие в хакатоне,university,2025-10-31,3,confirmed
+A00111,S0038,research,publication,Статья в сборнике студенческой конференции,national,2026-04-14,4,confirmed
+A00112,S0038,social,volunteering,Волонтёрство на городском мероприятии,city,2024-11-09,1,pending
+A00113,S0038,social,community,Работа в студенческом совете,university,2025-04-26,2,confirmed
+A00114,S0039,professional,certificate,Сертификат AWS Cloud Practitioner,international,2025-03-12,2,pending
+A00115,S0039,professional,certificate,Сертификат AWS Cloud Practitioner,international,2026-05-02,4,confirmed
+A00116,S0039,professional,certificate,Сертификат AWS Cloud Practitioner,international,2026-03-01,4,confirmed
+A00117,S0039,professional,internship,Летняя стажировка в ИТ-компании,university,2024-10-27,1,confirmed
+A00118,S0039,social,volunteering,Волонтёрство на городском мероприятии,city,2025-11-28,3,confirmed
+A00119,S0040,professional,certificate,Сертификат AWS Cloud Practitioner,international,2025-03-03,2,confirmed
+A00120,S0040,professional,skill,Подтверждённый навык: SQL,national,2026-04-21,4,confirmed
+A00121,S0040,social,volunteering,Волонтёрство на городском мероприятии,university,2025-03-04,2,confirmed
+A00122,S0042,professional,internship,Летняя стажировка в ИТ-компании,international,2025-02-02,2,confirmed
+A00123,S0042,professional,certificate,Сертификат Cisco CCNA,university,2025-05-09,2,confirmed
+A00124,S0042,social,community,Работа в студенческом совете,national,2025-02-02,2,confirmed
+A00125,S0042,social,volunteering,Волонтёрство на городском мероприятии,international,2024-11-03,1,confirmed
+A00126,S0043,research,conference,Доклад на научной конференции,university,2024-11-15,1,pending
+A00127,S0043,professional,skill,Подтверждённый навык: SQL,city,2026-04-18,4,confirmed
+A00128,S0043,social,community,Работа в студенческом совете,international,2025-10-29,3,pending
+A00129,S0044,professional,certificate,Сертификат Coursera: Machine Learning,national,2026-02-26,4,confirmed
+A00130,S0044,professional,certificate,Сертификат Cisco CCNA,international,2025-04-07,2,confirmed
+A00131,S0044,professional,skill,Подтверждённый навык: SQL,national,2025-12-06,3,confirmed
+A00132,S0044,social,competition,Участие в хакатоне,city,2025-04-09,2,confirmed
+A00133,S0045,social,competition,Участие в хакатоне,university,2025-12-12,3,confirmed
+A00134,S0046,research,conference,Доклад на научной конференции,national,2026-05-12,4,pending
+A00135,S0046,research,publication,Статья в сборнике студенческой конференции,university,2024-10-24,1,confirmed
+A00136,S0046,professional,certificate,Сертификат Cisco CCNA,national,2025-09-24,3,pending
+A00137,S0046,social,competition,Призёр олимпиады по программированию,university,2025-03-06,2,pending
+A00138,S0047,research,project,Участие в научном проекте кафедры,international,2025-02-19,2,confirmed
+A00139,S0047,research,project,Участие в научном проекте кафедры,university,2025-10-24,3,confirmed
+A00140,S0047,professional,certificate,Сертификат Coursera: Machine Learning,university,2024-12-10,1,confirmed
+A00141,S0047,professional,skill,Подтверждённый навык: SQL,city,2026-04-11,4,confirmed
+A00142,S0047,professional,certificate,Сертификат Coursera: Machine Learning,city,2025-02-26,2,confirmed
+A00143,S0047,social,competition,Участие в хакатоне,international,2024-09-11,1,confirmed
+A00144,S0047,social,competition,Призёр олимпиады по программированию,city,2025-04-04,2,pending
+A00145,S0048,professional,certificate,Сертификат Cisco CCNA,city,2024-10-17,1,confirmed
+A00146,S0048,professional,skill,Подтверждённый навык: SQL,international,2025-12-16,3,confirmed
+A00147,S0048,social,competition,Призёр олимпиады по программированию,national,2024-11-12,1,confirmed
+A00148,S0049,research,project,Участие в научном проекте кафедры,international,2025-03-30,2,confirmed
+A00149,S0049,professional,certificate,Сертификат AWS Cloud Practitioner,city,2025-12-28,3,confirmed
+A00150,S0049,social,competition,Участие в хакатоне,university,2026-02-03,4,confirmed
+A00151,S0050,research,conference,Доклад на научной конференции,city,2025-01-25,2,confirmed
+A00152,S0050,social,volunteering,Волонтёрство на городском мероприятии,national,2026-03-30,4,confirmed
+A00153,S0050,social,volunteering,Волонтёрство на городском мероприятии,international,2025-11-07,3,confirmed
+A00154,S0050,social,competition,Участие в хакатоне,university,2025-09-18,3,confirmed
+A00155,S0050,social,volunteering,Волонтёрство на городском мероприятии,city,2024-11-30,1,confirmed
+A00156,S0051,professional,certificate,Сертификат AWS Cloud Practitioner,international,2025-04-12,2,pending
+A00157,S0051,professional,certificate,Сертификат AWS Cloud Practitioner,university,2025-03-19,2,confirmed
+A00158,S0051,social,competition,Участие в хакатоне,university,2025-11-18,3,pending
+A00159,S0052,research,conference,Доклад на научной конференции,international,2026-03-18,4,confirmed
+A00160,S0052,professional,certificate,Сертификат AWS Cloud Practitioner,university,2024-12-11,1,confirmed
+A00161,S0052,social,volunteering,Волонтёрство на городском мероприятии,national,2024-11-09,1,confirmed
+A00162,S0052,social,competition,Призёр олимпиады по программированию,national,2024-12-12,1,pending
+A00163,S0053,professional,certificate,Сертификат AWS Cloud Practitioner,city,2026-03-29,4,confirmed
+A00164,S0053,professional,internship,Летняя стажировка в ИТ-компании,city,2025-10-14,3,confirmed
+A00165,S0053,social,competition,Призёр олимпиады по программированию,city,2024-09-21,1,confirmed
+A00166,S0053,social,community,Работа в студенческом совете,national,2024-10-02,1,confirmed
+A00167,S0054,professional,internship,Летняя стажировка в ИТ-компании,city,2025-02-12,2,confirmed
+A00168,S0054,professional,certificate,Сертификат Coursera: Machine Learning,university,2025-02-12,2,confirmed
+A00169,S0054,social,volunteering,Волонтёрство на городском мероприятии,university,2026-02-26,4,confirmed
+A00170,S0055,professional,skill,Подтверждённый навык: SQL,national,2026-03-06,4,confirmed
+A00171,S0055,professional,certificate,Сертификат Cisco CCNA,national,2024-11-24,1,confirmed
+A00172,S0055,social,competition,Призёр олимпиады по программированию,city,2025-11-17,3,confirmed
+A00173,S0055,social,competition,Призёр олимпиады по программированию,city,2026-01-20,4,confirmed
+A00174,S0056,research,publication,Статья в сборнике студенческой конференции,national,2026-05-07,4,confirmed
+A00175,S0056,professional,internship,Летняя стажировка в ИТ-компании,international,2026-03-06,4,confirmed
+A00176,S0058,social,competition,Участие в хакатоне,university,2025-12-08,3,confirmed
+A00177,S0058,social,volunteering,Волонтёрство на городском мероприятии,international,2024-12-13,1,confirmed
+A00178,S0058,social,volunteering,Волонтёрство на городском мероприятии,international,2025-11-28,3,confirmed
+A00179,S0059,professional,skill,Подтверждённый навык: SQL,city,2025-11-04,3,confirmed
+A00180,S0059,social,volunteering,Волонтёрство на городском мероприятии,city,2025-04-26,2,confirmed
+A00181,S0059,social,community,Работа в студенческом совете,city,2025-04-02,2,pending
