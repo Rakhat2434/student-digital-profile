@@ -1,0 +1,152 @@
+// Core database schema of the Student Digital Profile.
+// Prisma owns the migrations; the Python data service must not create tables.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DATABASE_URL_UNPOOLED")
+}
+
+enum Role {
+  STUDENT
+  TEACHER
+  ADMIN
+}
+
+enum Component {
+  research
+  professional
+  social
+}
+
+enum AchievementStatus {
+  pending
+  confirmed
+  rejected
+}
+
+model User {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  passwordHash String
+  name         String
+  role         Role
+  active       Boolean  @default(true)
+  createdAt    DateTime @default(now())
+
+  student      StudentProfile?  @relation("StudentUser")
+  advisees     StudentProfile[] @relation("Advisor")
+  imports      ImportBatch[]
+}
+
+model Group {
+  id          String           @id @default(cuid())
+  code        String           @unique
+  programCode String
+  programName String
+  students    StudentProfile[]
+}
+
+model StudentProfile {
+  id             String   @id @default(cuid())
+  studentCode    String   @unique
+  userId         String   @unique
+  user           User     @relation("StudentUser", fields: [userId], references: [id], onDelete: Cascade)
+  groupId        String
+  group          Group    @relation(fields: [groupId], references: [id])
+  advisorId      String?
+  advisor        User?    @relation("Advisor", fields: [advisorId], references: [id])
+  enrollmentYear Int
+
+  grades       Grade[]
+  lmsActivity  LmsActivity[]
+  achievements Achievement[]
+
+  @@index([advisorId])
+  @@index([groupId])
+}
+
+model Course {
+  id         String  @id @default(cuid())
+  code       String  @unique
+  name       String
+  credits    Int
+  semesterNo Int
+  grades     Grade[]
+}
+
+/// One result of a student in a course in a semester.
+/// Grade points are stored in hundredths (A = 400) so calculations are exact.
+model Grade {
+  id            String         @id @default(cuid())
+  studentId     String
+  student       StudentProfile @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  courseId      String
+  course        Course         @relation(fields: [courseId], references: [id])
+  semester      Int
+  academicYear  String?
+  scorePct      Decimal        @db.Decimal(5, 2)
+  letter        String
+  pointsX100    Int
+  credits       Int
+  importBatchId String?
+  importBatch   ImportBatch?   @relation(fields: [importBatchId], references: [id], onDelete: SetNull)
+  updatedAt     DateTime       @updatedAt
+
+  @@unique([studentId, courseId, semester])
+  @@index([studentId, semester])
+}
+
+model LmsActivity {
+  id                String         @id @default(cuid())
+  studentId         String
+  student           StudentProfile @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  semester          Int
+  assignmentsTotal  Int
+  assignmentsOnTime Int
+  logins            Int
+  forumPosts        Int
+  hoursOnline       Decimal        @db.Decimal(6, 1)
+
+  @@unique([studentId, semester])
+}
+
+model Achievement {
+  id        String            @id @default(cuid())
+  code      String            @unique
+  studentId String
+  student   StudentProfile    @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  component Component
+  type      String
+  title     String
+  level     String
+  date      DateTime          @db.Date
+  semester  Int
+  status    AchievementStatus
+
+  @@index([studentId])
+}
+
+/// Log of every confirmed import: what came in, what was fixed or rejected and why.
+model ImportBatch {
+  id                String   @id @default(cuid())
+  kind              String
+  filename          String
+  uploadedById      String
+  uploadedBy        User     @relation(fields: [uploadedById], references: [id])
+  createdAt         DateTime @default(now())
+  totalRows         Int
+  accepted          Int
+  fixed             Int
+  rejected          Int
+  duplicatesRemoved Int
+  created           Int
+  updated           Int
+  unchanged         Int
+  issues            Json
+  grades            Grade[]
+}
