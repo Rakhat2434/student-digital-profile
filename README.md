@@ -6,9 +6,23 @@ A diploma project that brings a student's academic records, GPA, semester progre
 
 ## Current status
 
-Planning, requirements and interactive prototyping. The team has integrated the proposal, literature/system comparisons, technology decisions, requirements, architecture, diagram exports, verification plan and prototype baseline into main. This SDP-10 follow-up adds the tracked implementation scaffold and the repository map.
+**MVP for the midterm review (MTR).** The repository contains a working web application in [apps/web](apps/web/README.md): CSV/Excel import with validation and cleaning, credit-weighted GPA and profile indicators, a student dashboard and an advisor workspace, with server-side role checks and automated tests. All data is synthetic.
 
-The repository does not yet contain an implemented web application, backend service, database migrations or application dependency manifests. Prototype screens use fictional data and scripted transitions. Existing baseline approval is preserved; the new structure needs its own review.
+Not implemented yet: teacher grade entry, achievement submission and confirmation, grading-policy administration, PDF export, localisation, integration and end-to-end tests.
+
+## Quick start
+
+```bash
+docker compose up -d db
+cd apps/web
+cp .env.example .env
+npm install
+npm run setup
+npm run dev      # http://localhost:3000, password for demo accounts: demo2026
+npm test
+```
+
+Full instructions, API and decisions: [apps/web/README.md](apps/web/README.md). AI use: [docs/ai-log.md](docs/ai-log.md).
 
 ## Problem and aim
 
@@ -32,7 +46,7 @@ Expected project outcomes are a functional web application, a structured databas
 
 PDF export, advanced competency portfolios, attendance, full Kazakh/Russian/English localisation and external university integrations are future enhancements. Native mobile applications and replacement of the university LMS are outside the initial scope.
 
-CSV/Excel import is **not settled**: the proposal places it in future scope, architecture includes it in the MVP and the verification plan assigns it Should priority. The team must resolve this before implementation. Teacher visibility, certificate storage and academic grading rules also need agreement; see the [requirements decision log](docs/requirements/05-requirements-specification.md).
+CSV/Excel import with cleaning is included in the MVP as the start of the core scenario (team decision for the MTR, December 2026; to be confirmed with the supervisor). Teacher visibility, certificate storage and academic grading rules still need agreement; see the [requirements decision log](docs/requirements/05-requirements-specification.md).
 
 ## Team
 
@@ -95,32 +109,6 @@ This branch preserves the accepted revision-03 prototype package: 41 screens and
 | scripts/ | Repository validation utilities |
 
 The [full folder map](docs/repository/10-repository-structure.md) describes each layer and where new work belongs. Empty implementation folders are tracked with .gitkeep; they do not contain a runnable application yet.
-
-## Open and verify locally
-
-Clone the team repository and inspect the branch you actually received:
-
-```powershell
-git clone https://github.com/Rakhat2434/student-digital-profile.git
-cd student-digital-profile
-git status --short --branch
-git branch -a
-```
-
-The command above downloads published work. Select `codex/sdp-10-repository-structure` with `git switch --track origin/codex/sdp-10-repository-structure` to review this structure after a fresh clone. In an existing checkout with that local branch, use `git switch codex/sdp-10-repository-structure`.
-
-Open Markdown in VS Code and preview it with Ctrl+Shift+V. Open `docs/ux/figma-prototype/preview.html` in a browser for the local clickable demonstration. Figma installation and package-only checks are documented in the [prototype builder guide](docs/ux/figma-prototype/README.md).
-
-Documentation checks:
-
-```powershell
-python scripts/check_repository.py
-git diff --check
-git log --oneline --decorate -12
-git diff origin/main...HEAD --stat
-```
-
-There is no application install/start/build command yet. Add verified runtime versions, dependency installation, environment examples, migrations, seed data, startup and test instructions once their implementation exists.
 
 ## Contributions
 
